@@ -1,0 +1,68 @@
+{
+  "repo": {
+    "owner": "hizkiariadi82",
+    "name": "iceage",
+    "branch": "main",
+    "pagesUrl": "https://hizkiariadi82.github.io/iceage/",
+    "rawUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage/main/",
+    "githubUrl": "https://github.com/hizkiariadi82/iceage"
+  },
+  "generatedAt": "2026-12-22T18:16:15Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "Ice Age 5 Collision Course",
+      "folder": "Ice Age 5 Collision Course",
+      "title": "Ice Age 5 Collision Course",
+      "description": "",
+      "tags": [],
+      "repo": "hizkiariadi82/iceage-data-1",
+      "branch": "main",
+      "src": "Ice Age 5 Collision Course/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-1/main/Ice%20Age%205%20Collision%20Course/master.m3u8",
+      "thumbnail": "Ice Age 5 Collision Course/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-1/main/Ice%20Age%205%20Collision%20Course/thumb.jpg",
+      "duration": 5889.33,
+      "durationLabel": "1:38:09",
+      "segments": 589,
+      "fileCount": 1089,
+      "sizeMB": 2028.22,
+      "createdAt": "2026-12-22T18:09:06Z",
+      "imdbId": "tt3416828",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Ice Age 5 Collision Course/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-1/main/Ice%20Age%205%20Collision%20Course/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Ice Age 5 Collision Course/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-1/main/Ice%20Age%205%20Collision%20Course/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
