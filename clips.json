@@ -7,9 +7,63 @@
     "rawUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage/main/",
     "githubUrl": "https://github.com/hizkiariadi82/iceage"
   },
-  "generatedAt": "2026-12-22T18:16:15Z",
-  "count": 1,
+  "generatedAt": "2026-12-22T18:25:54Z",
+  "count": 2,
   "clips": [
+    {
+      "id": "Ice Age 4 Continental Drift",
+      "folder": "Ice Age 4 Continental Drift",
+      "title": "Ice Age 4 Continental Drift",
+      "description": "",
+      "tags": [],
+      "repo": "hizkiariadi82/iceage-data-2",
+      "branch": "main",
+      "src": "Ice Age 4 Continental Drift/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-2/main/Ice%20Age%204%20Continental%20Drift/master.m3u8",
+      "thumbnail": "Ice Age 4 Continental Drift/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-2/main/Ice%20Age%204%20Continental%20Drift/thumb.jpg",
+      "duration": 5487.75,
+      "durationLabel": "1:31:28",
+      "segments": 610,
+      "fileCount": 1076,
+      "sizeMB": 2134.38,
+      "createdAt": "2026-12-22T18:19:13Z",
+      "imdbId": "tt1667889",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Ice Age 4 Continental Drift/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-2/main/Ice%20Age%204%20Continental%20Drift/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Ice Age 4 Continental Drift/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-2/main/Ice%20Age%204%20Continental%20Drift/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Ice Age 5 Collision Course",
       "folder": "Ice Age 5 Collision Course",
