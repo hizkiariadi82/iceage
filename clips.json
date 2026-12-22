@@ -7,9 +7,63 @@
     "rawUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage/main/",
     "githubUrl": "https://github.com/hizkiariadi82/iceage"
   },
-  "generatedAt": "2026-12-22T18:45:53Z",
-  "count": 3,
+  "generatedAt": "2026-12-22T19:00:44Z",
+  "count": 4,
   "clips": [
+    {
+      "id": "Ice Age 2 The Meltdown",
+      "folder": "Ice Age 2 The Meltdown",
+      "title": "Ice Age 2 The Meltdown",
+      "description": "",
+      "tags": [],
+      "repo": "hizkiariadi82/iceage-data-4",
+      "branch": "main",
+      "src": "Ice Age 2 The Meltdown/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-4/main/Ice%20Age%202%20The%20Meltdown/master.m3u8",
+      "thumbnail": "Ice Age 2 The Meltdown/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-4/main/Ice%20Age%202%20The%20Meltdown/thumb.jpg",
+      "duration": 5578.67,
+      "durationLabel": "1:32:59",
+      "segments": 1116,
+      "fileCount": 1590,
+      "sizeMB": 3555.53,
+      "createdAt": "2026-12-22T18:49:29Z",
+      "imdbId": "tt0438097",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Ice Age 2 The Meltdown/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-4/main/Ice%20Age%202%20The%20Meltdown/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Ice Age 2 The Meltdown/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/hizkiariadi82/iceage-data-4/main/Ice%20Age%202%20The%20Meltdown/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Ice Age 4 Continental Drift",
       "folder": "Ice Age 4 Continental Drift",
